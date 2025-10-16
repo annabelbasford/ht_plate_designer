@@ -1,0 +1,242 @@
+[
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di1"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di2"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di3"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di4"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di5"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di6"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di7"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di8"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di9"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di10"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di11"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di12"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di13"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di14"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di15"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di16"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di1"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di2"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di3"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di4"
+    },    
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di5"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di6"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di7"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di8"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di9"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di10"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di11"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di12"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di13"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di14"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di15"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di16"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di1"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di2"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di3"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di4"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di5"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di6"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di7"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di8"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di9"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di10"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di11"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di12"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di13"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di14"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di15"
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di16"
+    }
+]

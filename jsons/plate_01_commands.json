@@ -1,0 +1,770 @@
+[
+    {
+        "substance": "Di1",
+        "amount": 164,
+        "plate": 4,
+        "location": [
+            "A1"
+        ]
+    },
+    {
+        "substance": "Di1",
+        "amount": 164,
+        "plate": 4,
+        "location": [
+            "C1"
+        ]
+    },
+    {
+        "substance": "Di1",
+        "amount": 164,
+        "plate": 4,
+        "location": [
+            "E1"
+        ]
+    },
+    {
+        "substance": "Di10",
+        "amount": 164,
+        "plate": 4,
+        "location": [
+            "B2"
+        ]
+    },
+    {
+        "substance": "Di10",
+        "amount": 164,
+        "plate": 4,
+        "location": [
+            "D2"
+        ]
+    },
+    {
+        "substance": "Di10",
+        "amount": 164,
+        "plate": 4,
+        "location": [
+            "F2"
+        ]
+    },
+    {
+        "substance": "Di11",
+        "amount": 263,
+        "plate": 4,
+        "location": [
+            "B3"
+        ]
+    },
+    {
+        "substance": "Di11",
+        "amount": 263,
+        "plate": 4,
+        "location": [
+            "D3"
+        ]
+    },
+    {
+        "substance": "Di11",
+        "amount": 263,
+        "plate": 4,
+        "location": [
+            "F3"
+        ]
+    },
+    {
+        "substance": "Di12",
+        "amount": 263,
+        "plate": 4,
+        "location": [
+            "B4"
+        ]
+    },
+    {
+        "substance": "Di12",
+        "amount": 263,
+        "plate": 4,
+        "location": [
+            "D4"
+        ]
+    },
+    {
+        "substance": "Di12",
+        "amount": 263,
+        "plate": 4,
+        "location": [
+            "F4"
+        ]
+    },
+    {
+        "substance": "Di13",
+        "amount": 405,
+        "plate": 4,
+        "location": [
+            "B5"
+        ]
+    },
+    {
+        "substance": "Di13",
+        "amount": 405,
+        "plate": 4,
+        "location": [
+            "D5"
+        ]
+    },
+    {
+        "substance": "Di13",
+        "amount": 405,
+        "plate": 4,
+        "location": [
+            "F5"
+        ]
+    },
+    {
+        "substance": "Di14",
+        "amount": 231,
+        "plate": 4,
+        "location": [
+            "B6"
+        ]
+    },
+    {
+        "substance": "Di14",
+        "amount": 231,
+        "plate": 4,
+        "location": [
+            "D6"
+        ]
+    },
+    {
+        "substance": "Di14",
+        "amount": 231,
+        "plate": 4,
+        "location": [
+            "F6"
+        ]
+    },
+    {
+        "substance": "Di15",
+        "amount": 349,
+        "plate": 4,
+        "location": [
+            "B7"
+        ]
+    },
+    {
+        "substance": "Di15",
+        "amount": 349,
+        "plate": 4,
+        "location": [
+            "D7"
+        ]
+    },
+    {
+        "substance": "Di15",
+        "amount": 349,
+        "plate": 4,
+        "location": [
+            "F7"
+        ]
+    },
+    {
+        "substance": "Di16",
+        "amount": 358,
+        "plate": 4,
+        "location": [
+            "B8"
+        ]
+    },
+    {
+        "substance": "Di16",
+        "amount": 358,
+        "plate": 4,
+        "location": [
+            "D8"
+        ]
+    },
+    {
+        "substance": "Di16",
+        "amount": 358,
+        "plate": 4,
+        "location": [
+            "F8"
+        ]
+    },
+    {
+        "substance": "Di2",
+        "amount": 253,
+        "plate": 4,
+        "location": [
+            "A2"
+        ]
+    },
+    {
+        "substance": "Di2",
+        "amount": 253,
+        "plate": 4,
+        "location": [
+            "C2"
+        ]
+    },
+    {
+        "substance": "Di2",
+        "amount": 253,
+        "plate": 4,
+        "location": [
+            "E2"
+        ]
+    },
+    {
+        "substance": "Di3",
+        "amount": 240,
+        "plate": 4,
+        "location": [
+            "A3"
+        ]
+    },
+    {
+        "substance": "Di3",
+        "amount": 240,
+        "plate": 4,
+        "location": [
+            "C3"
+        ]
+    },
+    {
+        "substance": "Di3",
+        "amount": 240,
+        "plate": 4,
+        "location": [
+            "E3"
+        ]
+    },
+    {
+        "substance": "Di4",
+        "amount": 164,
+        "plate": 4,
+        "location": [
+            "A4"
+        ]
+    },
+    {
+        "substance": "Di4",
+        "amount": 164,
+        "plate": 4,
+        "location": [
+            "C4"
+        ]
+    },
+    {
+        "substance": "Di4",
+        "amount": 164,
+        "plate": 4,
+        "location": [
+            "E4"
+        ]
+    },
+    {
+        "substance": "Di5",
+        "amount": 253,
+        "plate": 4,
+        "location": [
+            "A5"
+        ]
+    },
+    {
+        "substance": "Di5",
+        "amount": 253,
+        "plate": 4,
+        "location": [
+            "C5"
+        ]
+    },
+    {
+        "substance": "Di5",
+        "amount": 253,
+        "plate": 4,
+        "location": [
+            "E5"
+        ]
+    },
+    {
+        "substance": "Di6",
+        "amount": 258,
+        "plate": 4,
+        "location": [
+            "A6"
+        ]
+    },
+    {
+        "substance": "Di6",
+        "amount": 258,
+        "plate": 4,
+        "location": [
+            "C6"
+        ]
+    },
+    {
+        "substance": "Di6",
+        "amount": 258,
+        "plate": 4,
+        "location": [
+            "E6"
+        ]
+    },
+    {
+        "substance": "Di7",
+        "amount": 287,
+        "plate": 4,
+        "location": [
+            "A7"
+        ]
+    },
+    {
+        "substance": "Di7",
+        "amount": 287,
+        "plate": 4,
+        "location": [
+            "C7"
+        ]
+    },
+    {
+        "substance": "Di7",
+        "amount": 287,
+        "plate": 4,
+        "location": [
+            "E7"
+        ]
+    },
+    {
+        "substance": "Di8",
+        "amount": 290,
+        "plate": 4,
+        "location": [
+            "A8"
+        ]
+    },
+    {
+        "substance": "Di8",
+        "amount": 290,
+        "plate": 4,
+        "location": [
+            "C8"
+        ]
+    },
+    {
+        "substance": "Di8",
+        "amount": 290,
+        "plate": 4,
+        "location": [
+            "E8"
+        ]
+    },
+    {
+        "substance": "Di9",
+        "amount": 172,
+        "plate": 4,
+        "location": [
+            "B1"
+        ]
+    },
+    {
+        "substance": "Di9",
+        "amount": 172,
+        "plate": 4,
+        "location": [
+            "D1"
+        ]
+    },
+    {
+        "substance": "Di9",
+        "amount": 172,
+        "plate": 4,
+        "location": [
+            "F1"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "A1"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "A2"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "A3"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "A4"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "A5"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "A6"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "A7"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "A8"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "B1"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "B2"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "B3"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "B4"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "B5"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "B6"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "B7"
+        ]
+    },
+    {
+        "substance": "TriC",
+        "amount": 90,
+        "plate": 4,
+        "location": [
+            "B8"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "C1"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "C2"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "C3"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "C4"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "C5"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "C6"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "C7"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "C8"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "D1"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "D2"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "D3"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "D4"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "D5"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "D6"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "D7"
+        ]
+    },
+    {
+        "substance": "TriV",
+        "amount": 115,
+        "plate": 4,
+        "location": [
+            "D8"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "E1"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "E2"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "E3"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "E4"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "E5"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "E6"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "E7"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "E8"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "F1"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "F2"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "F3"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "F4"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "F5"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "F6"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "F7"
+        ]
+    },
+    {
+        "substance": "TriW",
+        "amount": 167,
+        "plate": 4,
+        "location": [
+            "F8"
+        ]
+    }
+]

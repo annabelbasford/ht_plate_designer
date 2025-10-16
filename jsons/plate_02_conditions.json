@@ -1,0 +1,422 @@
+[
+    {
+        "reaction_type": "three_component_OCP",
+        "tri_name": "TriG",
+        "di_name": "Di17",
+        "tri2_name": "TriC",
+        "tri_smiles": "O=Cc1cc(C=O)cc(C=O)c1",
+        "di_smiles": "NCCN",
+        "tri2_smiles": "NCCN(CCN)CCN",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "01",
+        "plate_location": "A1",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            3,
+            3,
+            1
+        ],
+        "reaction_mmol": [
+            0.0046,
+            0.0046,
+            0.0015
+        ],
+        "reaction_vol": [
+            149,
+            55,
+            45,
+            751
+        ]
+    },
+    {
+        "reaction_type": "three_component_OCP",
+        "tri_name": "TriG",
+        "di_name": "Di24",
+        "tri2_name": "TriC",
+        "tri_smiles": "O=Cc1cc(C=O)cc(C=O)c1",
+        "di_smiles": "N[C@@H]1[C@H](CCCC1)N",
+        "tri2_smiles": "NCCN(CCN)CCN",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "02",
+        "plate_location": "A2",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            3,
+            3,
+            1
+        ],
+        "reaction_mmol": [
+            0.0046,
+            0.0046,
+            0.0015
+        ],
+        "reaction_vol": [
+            149,
+            105,
+            45,
+            701
+        ]
+    },
+    {
+        "reaction_type": "three_component_OCP",
+        "tri_name": "TriG",
+        "di_name": "Di17",
+        "tri2_name": "TriV",
+        "tri_smiles": "O=Cc1cc(C=O)cc(C=O)c1",
+        "di_smiles": "NCCN",
+        "tri2_smiles": "N[C@@H](C)CN(C[C@H](C)N)C[C@H](C)N",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "03",
+        "plate_location": "A3",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            3,
+            3,
+            1
+        ],
+        "reaction_mmol": [
+            0.0046,
+            0.0046,
+            0.0015
+        ],
+        "reaction_vol": [
+            149,
+            55,
+            58,
+            738
+        ]
+    },
+    {
+        "reaction_type": "three_component_OCP",
+        "tri_name": "TriG",
+        "di_name": "Di24",
+        "tri2_name": "TriV",
+        "tri_smiles": "O=Cc1cc(C=O)cc(C=O)c1",
+        "di_smiles": "N[C@@H]1[C@H](CCCC1)N",
+        "tri2_smiles": "N[C@@H](C)CN(C[C@H](C)N)C[C@H](C)N",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "04",
+        "plate_location": "A4",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            3,
+            3,
+            1
+        ],
+        "reaction_mmol": [
+            0.0046,
+            0.0046,
+            0.0015
+        ],
+        "reaction_vol": [
+            149,
+            105,
+            58,
+            688
+        ]
+    },
+    {
+        "reaction_type": "three_component_OCP",
+        "tri_name": "TriG",
+        "di_name": "Di17",
+        "tri2_name": "TriW",
+        "tri_smiles": "O=Cc1cc(C=O)cc(C=O)c1",
+        "di_smiles": "NCCN",
+        "tri2_smiles": "N[C@@H](C(C)C)CN(C[C@H](C(C)C)N)C[C@H](C(C)C)N",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "05",
+        "plate_location": "A5",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            3,
+            3,
+            1
+        ],
+        "reaction_mmol": [
+            0.0046,
+            0.0046,
+            0.0015
+        ],
+        "reaction_vol": [
+            149,
+            55,
+            84,
+            712
+        ]
+    },
+    {
+        "reaction_type": "three_component_OCP",
+        "tri_name": "TriG",
+        "di_name": "Di24",
+        "tri2_name": "TriW",
+        "tri_smiles": "O=Cc1cc(C=O)cc(C=O)c1",
+        "di_smiles": "N[C@@H]1[C@H](CCCC1)N",
+        "tri2_smiles": "N[C@@H](C(C)C)CN(C[C@H](C(C)C)N)C[C@H](C(C)C)N",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "06",
+        "plate_location": "A6",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            3,
+            3,
+            1
+        ],
+        "reaction_mmol": [
+            0.0046,
+            0.0046,
+            0.0015
+        ],
+        "reaction_vol": [
+            149,
+            105,
+            84,
+            662
+        ]
+    },
+    {
+        "reaction_type": "two_component_tritri",
+        "tri_name": "TriC",
+        "tri2_name": "TriJ",
+        "tri_smiles": "NCCN(CCN)CCN",
+        "tri2_smiles": "O=Cc1ccc(N(c2ccc(C=O)cc2)c2ccc(C=O)cc2)cc1",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "07",
+        "plate_location": "A7",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            4,
+            4
+        ],
+        "reaction_mmol": [
+            0.0046,
+            0.0046
+        ],
+        "reaction_vol": [
+            134,
+            303,
+            563
+        ]
+    },
+    {
+        "reaction_type": "two_component_tritri",
+        "tri_name": "TriV",
+        "tri2_name": "TriJ",
+        "tri_smiles": "N[C@@H](C)CN(C[C@H](C)N)C[C@H](C)N",
+        "tri2_smiles": "O=Cc1ccc(N(c2ccc(C=O)cc2)c2ccc(C=O)cc2)cc1",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "08",
+        "plate_location": "A8",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            4,
+            4
+        ],
+        "reaction_mmol": [
+            0.0046,
+            0.0046
+        ],
+        "reaction_vol": [
+            173,
+            303,
+            524
+        ]
+    },
+    {
+        "reaction_type": "two_component_tritri",
+        "tri_name": "TriW",
+        "tri2_name": "TriJ",
+        "tri_smiles": "N[C@@H](C(C)C)CN(C[C@H](C(C)C)N)C[C@H](C(C)C)N",
+        "tri2_smiles": "O=Cc1ccc(N(c2ccc(C=O)cc2)c2ccc(C=O)cc2)cc1",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "09",
+        "plate_location": "B1",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            4,
+            4
+        ],
+        "reaction_mmol": [
+            0.0046,
+            0.0046
+        ],
+        "reaction_vol": [
+            251,
+            303,
+            446
+        ]
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di35",
+        "tri_smiles": "NCCN(CCN)CCN",
+        "di_smiles": "O=Cc1ccc(N2C(=O)C3C4C=CC(C3C2=O)C2C(=O)N(c3ccc(C=O)cc3)C(=O)C42)cc1",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "10",
+        "plate_location": "B2",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            4,
+            8
+        ],
+        "reaction_mmol": [
+            0.0031,
+            0.0061
+        ],
+        "reaction_vol": [
+            90,
+            557,
+            353
+        ]
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di35",
+        "tri_smiles": "N[C@@H](C)CN(C[C@H](C)N)C[C@H](C)N",
+        "di_smiles": "O=Cc1ccc(N2C(=O)C3C4C=CC(C3C2=O)C2C(=O)N(c3ccc(C=O)cc3)C(=O)C42)cc1",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "11",
+        "plate_location": "B3",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            4,
+            8
+        ],
+        "reaction_mmol": [
+            0.0031,
+            0.0061
+        ],
+        "reaction_vol": [
+            115,
+            557,
+            328
+        ]
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di35",
+        "tri_smiles": "N[C@@H](C(C)C)CN(C[C@H](C(C)C)N)C[C@H](C(C)C)N",
+        "di_smiles": "O=Cc1ccc(N2C(=O)C3C4C=CC(C3C2=O)C2C(=O)N(c3ccc(C=O)cc3)C(=O)C42)cc1",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "12",
+        "plate_location": "B4",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            4,
+            8
+        ],
+        "reaction_mmol": [
+            0.0031,
+            0.0061
+        ],
+        "reaction_vol": [
+            167,
+            557,
+            276
+        ]
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriC",
+        "di_name": "Di36",
+        "tri_smiles": "NCCN(CCN)CCN",
+        "di_smiles": "O=Cc1ccc(N2C(=O)c3ccc4c5c(ccc(c35)C2=O)C(=O)N(c2ccc(C=O)cc2)C4=O)cc1",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "13",
+        "plate_location": "B5",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            4,
+            8
+        ],
+        "reaction_mmol": [
+            0.0031,
+            0.0061
+        ],
+        "reaction_vol": [
+            90,
+            582,
+            328
+        ]
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriV",
+        "di_name": "Di36",
+        "tri_smiles": "N[C@@H](C)CN(C[C@H](C)N)C[C@H](C)N",
+        "di_smiles": "O=Cc1ccc(N2C(=O)c3ccc4c5c(ccc(c35)C2=O)C(=O)N(c2ccc(C=O)cc2)C4=O)cc1",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "14",
+        "plate_location": "B6",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            4,
+            8
+        ],
+        "reaction_mmol": [
+            0.0031,
+            0.0061
+        ],
+        "reaction_vol": [
+            115,
+            582,
+            303
+        ]
+    },
+    {
+        "reaction_type": "two_component_tridi",
+        "tri_name": "TriW",
+        "di_name": "Di36",
+        "tri_smiles": "N[C@@H](C(C)C)CN(C[C@H](C(C)C)N)C[C@H](C(C)C)N",
+        "di_smiles": "O=Cc1ccc(N2C(=O)c3ccc4c5c(ccc(c35)C2=O)C(=O)N(c2ccc(C=O)cc2)C4=O)cc1",
+        "experiment": "AB-05-001",
+        "plate": 2,
+        "formulation_number": "15",
+        "plate_location": "B7",
+        "temperature": 25.0,
+        "solvent": "CHCl3",
+        "reaction_equiv": [
+            4,
+            8
+        ],
+        "reaction_mmol": [
+            0.0031,
+            0.0061
+        ],
+        "reaction_vol": [
+            167,
+            582,
+            251
+        ]
+    }
+]

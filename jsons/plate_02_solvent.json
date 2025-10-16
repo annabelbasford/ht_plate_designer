@@ -1,0 +1,122 @@
+[
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "A1"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "A2"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "A3"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "A4"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "A5"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "A6"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "A7"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "A8"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "B1"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "B2"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "B3"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "B4"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "B5"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "B6"
+        ]
+    },
+    {
+        "substance": "CHCl3",
+        "amount": 1000,
+        "plate": 2,
+        "location": [
+            "B7"
+        ]
+    }
+]
