@@ -140,6 +140,3 @@ python 03_make_opentrons_script.py   --experiment AB-05-001   --commands outputs
 
 ---
 
-## License
-
-MIT License — see LICENSE file.
